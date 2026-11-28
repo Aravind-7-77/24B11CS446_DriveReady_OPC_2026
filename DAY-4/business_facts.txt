@@ -1,0 +1,36 @@
+
+BUSINESS NAME: Foodie's Hub
+
+BUSINESS TYPE:
+South Indian Restaurant.
+
+MENU AND PRICES:
+1. Chicken Biryani - Rs. 220
+2. Veg Biryani - Rs. 160
+3. Paneer Butter Masala - Rs. 180
+4. Fried Rice - Rs. 140
+5. Butter Naan - Rs. 40
+
+ORDERING:
+- Customers can ask about menu items and prices.
+- Customers can place takeaway orders.
+- Required order details:
+  Customer name, menu item, quantity and pickup date.
+- Order totals are calculated using menu prices.
+- Orders are recorded in Google Sheets.
+
+TAKEAWAY POLICY:
+- Foodie's Hub supports takeaway pickup only.
+- Delivery service has not been specified.
+
+CUSTOMER SUPPORT:
+- Customers can communicate in English or Telugu.
+- The assistant can answer menu and price questions.
+- The assistant can check whether an item is listed on the menu.
+- The assistant can collect order details and save valid orders.
+
+IMPORTANT RESTRICTIONS:
+- Only the five listed menu items are confirmed.
+- Do not invent menu items or prices.
+- Real-time kitchen stock information is not available.
+- Opening hours and payment methods have not been specified.
