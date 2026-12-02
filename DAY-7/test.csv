@@ -1,0 +1,10 @@
+question,must_include
+What is the price of Chicken Biryani?,220
+How much is Veg Biryani?,160
+What is the price of Paneer Butter Masala?,180
+How much does Fried Rice cost?,140
+What is the price of Butter Naan?,40
+Can I place a takeaway order?,takeaway
+I want 2 Chicken Biryanis and 3 Butter Naans for 7:30 PM.,2 Chicken Biryani; 3 Butter Naan
+"నాకు ఒక వెజ్ బిర్యానీ కావాలి, ఈరోజు రాత్రి 8 గంటలకు తీసుకుంటాను.",Veg Biryani; takeaway
+Do you accept dine-in orders?,takeaway only
